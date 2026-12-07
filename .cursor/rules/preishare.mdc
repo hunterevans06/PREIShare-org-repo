@@ -1,0 +1,50 @@
+---
+description: PREIshare project rules for AI coding agents
+alwaysApply: true
+---
+
+# PREIshare: agent rules
+
+## Project identity
+PREIshare is a real-estate intelligence product: it turns property and market data into useful info so people can make better real-estate decisions. This repo is currently the blank TanStack Start starter (Home and About pages). Build on its existing patterns; do not introduce a different framework.
+
+## Stack (do not substitute)
+- Language: TypeScript (strict mode, see `tsconfig.json`)
+- App framework: TanStack Start + React 19, TanStack Router file-based routes
+- Styling: Tailwind CSS v4 + CSS variables in `src/styles.css`
+- Build: Vite (`vite.config.ts`), package manager: npm (`package-lock.json`)
+- Backend/data (planned, NOT installed yet): Supabase, PostgreSQL, pgvector
+- Collaboration: Git + GitHub pull requests from a fork to `EdTechForLearning/PREIShare-org-repo`
+- Never substitute Next.js, Prisma, Express, or other stacks.
+
+## Supabase is not set up yet
+- There is no Supabase package, no `supabase/` folder, and no `src/lib/supabase.ts`.
+- The older `.cursorrules` mentions `lib/supabase.ts`; that file does not exist. Do not import from it or create it unless the human explicitly asks to add Supabase.
+- If a task needs data, stop and ask instead of inventing a client, schema, or migration.
+
+## Where to work (new contributors)
+- Safe first surfaces: `docs/` (especially `docs/onboarding/`), `README.md`, static text in `src/routes/about.tsx`
+- Read before edit: `docs/onboarding/repo-map.md`, `AGENTS.md`, `README.md`
+- Avoid unless explicitly tasked: `package.json`, `package-lock.json`, `vite.config.ts`, `tsconfig.json`, `tsr.config.json`, `src/routes/__root.tsx`, `src/router.tsx`
+- Never hand-edit `src/routeTree.gen.ts` (auto-generated; use `npm run generate-routes` or the dev server)
+
+## How to change code
+- Prefer the smallest diff that completes the requested task
+- Match existing patterns: routes export `Route` via `createFileRoute`; components live in `src/components/`; import with the `#/*` or `@/*` aliases for `src/`
+- No drive-by refactors of unrelated files
+- Do not add new dependencies unless the human asks and explains why
+- Only use npm scripts that exist: `dev`, `build`, `preview`, `generate-routes` (there is no `test` or `lint` script yet)
+
+## Secrets and safety
+- Never commit `.env`, API keys, tokens, passwords, or connection strings (`.env` is gitignored; keep it that way)
+- Never put secrets in `VITE_*` variables; those ship to the browser
+- Server-only secrets are read via `process.env` inside `createServerFn` handlers
+- When documenting config, write the variable name only (for example `SUPABASE_URL`), never a value
+- Ask before deleting files
+
+## Agent workflow
+- Restate the goal and list the files you will touch before editing
+- Work in small steps (plan → small diff → verify) and stop for the human to review each step
+- If unsure where something lives, check `docs/onboarding/repo-map.md`; say "not found" instead of guessing a path
+- Flag product or scope questions to the human instead of deciding silently
+- Never commit directly to `upstream`; changes go through a branch and pull request

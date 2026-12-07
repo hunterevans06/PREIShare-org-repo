@@ -9,6 +9,22 @@ Before editing files for a substantial task:
 - Multiple matches: prefer the most specific local skill for the package or concern you are changing; load additional skills only when the task spans multiple packages or concerns.
 <!-- intent-skills:end -->
 
+# PREIshare: start here (humans and agents)
+
+PREIshare is a real-estate intelligence product: it turns property and market data into useful info so people can make better real-estate decisions. Right now this repo is the blank TanStack Start starter that the product will grow from.
+
+- **Rules every agent must follow:** `.cursor/rules/preishare.mdc` (Cursor loads it automatically with `alwaysApply: true`). Other AI tools should read that file too.
+- **Human onboarding docs:** `docs/onboarding/`
+  - `team-orientation-notes.md`: mission, PR workflow, first-PR definition of done
+  - `setup-log.md`: fork, clone, and remote setup
+  - `repo-map.md`: what each folder is for, safe vs do-not-edit-yet areas
+- **Stack:** TypeScript, TanStack Start, React, Tailwind CSS v4, Vite, npm. Supabase, PostgreSQL, and pgvector are the planned data layer but are **not installed yet**. Do not create or import `lib/supabase.ts` (the older `.cursorrules` mentions it, but it does not exist).
+- **How agents should work:** plan → smallest diff → verify. List files before editing, no drive-by refactors, no new dependencies without a reason, never hand-edit `src/routeTree.gen.ts`.
+- **Safety:** never commit `.env` or any key, token, password, or connection string. Document variable names only.
+- **Git:** work on a branch in your fork (`origin`), open a pull request to the team repo (`upstream`). Never push to `upstream`.
+
+The sections below are the original scaffold notes from the team.
+
 # Project context
 
 ## Scaffold commands
