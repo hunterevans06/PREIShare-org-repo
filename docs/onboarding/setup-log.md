@@ -79,9 +79,11 @@ nothing to commit, working tree clean
 ### Default branch
 
 ```text
-$ git branch --show-current
-main
+$ git branch
+* main
 ```
+
+Note (corrected 2026-12-07): this log originally showed `git branch --show-current`, but that option doesn't exist in my Git 2.15.0 (it was added in 2.22). The default branch was confirmed as `main` by the AI agent's own git check on my clone and by `git status` ("On branch main"). On my machine, use `git branch` and look for the `*`.
 
 Default branch name: `main`
 Working tree clean after clone: PASS
