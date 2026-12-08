@@ -31,6 +31,17 @@ hun***@outlook.com   (redacted for the shared log)
 
 Identity configured: PASS
 
+### Node and npm (added 2026-12-07, run in the repo folder)
+
+```text
+hunterevans@Mac PREIShare-org-repo % node --version
+v20.18.0
+hunterevans@Mac PREIShare-org-repo % npm --version
+10.8.2
+```
+
+Node installed: PASS. Note: recent Vite versions (this repo uses Vite 8) need Node 20.19+ or 22.12+, so I may need to upgrade Node before `npm run dev` works. Not run yet.
+
 ## 3. Clone (of MY fork)
 
 - Parent directory used: `~/projects`

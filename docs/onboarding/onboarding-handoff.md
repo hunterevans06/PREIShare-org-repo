@@ -43,7 +43,7 @@ Only facts from `setup-log.md` and later steps:
 - OS: macOS (Apple Silicon)
 - Git: `git version 2.15.0`
 - Git user.name / user.email configured: yes (`Hunter Evans` / `hun***@outlook.com`)
-- Node / package manager versions: `node v20.18.0`, `npm 10.8.2`
+- Node / package manager versions: `node v20.18.0`, `npm 10.8.2` (recorded in `setup-log.md` §2)
 - Package manager: npm (per `package-lock.json`, `.cta.json`, `AGENTS.md`)
 - Clone path: `~/projects/PREIShare-org-repo`
 - origin (my fork): https://github.com/hunterevans06/PREIShare-org-repo.git
