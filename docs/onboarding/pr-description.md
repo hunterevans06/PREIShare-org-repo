@@ -19,7 +19,7 @@ PREIshare had no contributors roster, and `README.md` still opened with the gene
 - Created `CONTRIBUTORS.md` with a roster table and one row for me (name, GitHub handle, role, onboarded date).
 - Added a short "PREIshare" title and 4-sentence intro at the top of `README.md`, above the existing starter text. No existing lines were removed or changed.
 - Docs-only: no changes to `src/`, `package.json`, config, or agent rules.
-- Branched from `upstream/main` so this PR contains only these 2 files. My onboarding docs (plan, notes, repo map, setup log, AI tooling verification) stay on my fork: https://github.com/hunterevans06/PREIShare-org-repo/tree/main/docs/onboarding
+- Branched from `upstream/main` so this PR contains only these 2 files. (My onboarding notes mention an earlier branch, `docs/first-contribution-hunterevans06`. That one also carried all my onboarding docs, so I opened this PR from this clean branch instead.) My onboarding docs (plan, notes, repo map, setup log, AI tooling verification) stay on my fork: https://github.com/hunterevans06/PREIShare-org-repo/tree/main/docs/onboarding
 - I used an AI coding agent in small cycles and reviewed each diff. I rejected one extra README line the agent added that wasn't in my plan.
 
 ## What reviewers should look at
@@ -31,7 +31,7 @@ PREIshare had no contributors roster, and `README.md` still opened with the gene
 1. Open the **Files changed** tab and confirm only `CONTRIBUTORS.md` and `README.md` appear (2 files, 15 additions, 0 deletions).
 2. Click **"Display the rich diff"** on both files and confirm the table and intro render as clean Markdown.
 3. Search the diff for tokens, passwords, emails, or local file paths. Expect none.
-4. (Optional) Check out the branch and run `npm run dev`. Nothing should change, since this is docs-only.
+4. Not run: `npm run dev` / `npm run build`. This PR is docs-only and doesn't touch `src/`, `package.json`, or config, so the app build isn't affected. (I haven't installed dependencies locally yet, so I'm not claiming a dev-server check.)
 
 ## Screenshots / notes
 No UI screenshots (docs-only change).
